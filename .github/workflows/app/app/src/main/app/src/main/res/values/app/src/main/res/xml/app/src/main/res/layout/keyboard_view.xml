@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="horizontal"
+    android:padding="12dp"
+    android:background="#1E1E1E">
+
+    <Button
+        android:id="@+id/btn_switch"
+        android:layout_width="wrap_content"
+        android:layout_height="56dp"
+        android:text="تبديل" />
+
+    <Button
+        android:id="@+id/btn_space"
+        android:layout_width="0dp"
+        android:layout_weight="1"
+        android:layout_height="56dp"
+        android:layout_marginHorizontal="8dp"
+        android:text="~~~~~~" />
+
+    <Button
+        android:id="@+id/btn_backspace"
+        android:layout_width="wrap_content"
+        android:layout_height="56dp"
+        android:text="مسح" />
+</LinearLayout>
